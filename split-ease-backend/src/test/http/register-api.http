@@ -1,0 +1,41 @@
+@baseUrl = http://localhost:8080
+
+### Health check
+GET {{baseUrl}}/health
+Accept: application/json
+
+### Register - success
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Anwar Awal",
+  "email": "anwar@example.com",
+  "password": "Password1",
+  "phone": "+905000000000"
+}
+
+### Register - duplicate email
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Another User",
+  "email": "anwar@example.com",
+  "password": "Password1",
+  "phone": "+905000000001"
+}
+
+### Register - invalid password
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Weak Password User",
+  "email": "weak@example.com",
+  "password": "password",
+  "phone": "+905000000002"
+}

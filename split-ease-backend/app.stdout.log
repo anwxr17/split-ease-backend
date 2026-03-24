@@ -1,0 +1,11 @@
+2026-03-24 16:53:02.153 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-03-24 16:53:02.414 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-24 16:53:12.897 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6dd91637
+2026-03-24 16:53:12.900 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+Database connected successfully.
+2026-03-24 16:53:13.407 [main] INFO  Application - Application started in 11.554 seconds.
+2026-03-24 16:53:13.836 [DefaultDispatcher-worker-1] INFO  Application - Responding at http://127.0.0.1:8080
+2026-03-24 16:53:14.631 [eventLoopGroupProxy-4-1] INFO  Application - 200 OK: GET - /health in 97ms
+2026-03-24 16:53:15.738 [eventLoopGroupProxy-4-1] INFO  Application - 201 Created: POST - /api/auth/register in 958ms
+2026-03-24 16:53:16.311 [eventLoopGroupProxy-4-1] INFO  Application - 200 OK: POST - /api/auth/login in 446ms
+2026-03-24 16:53:16.819 [eventLoopGroupProxy-4-1] INFO  Application - 401 Unauthorized: POST - /api/auth/login in 253ms
